@@ -1,0 +1,194 @@
+:root {
+  color-scheme: dark;
+}
+
+body, #root, .app-root {
+  background-color: #0d1117;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: #161b22;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.header h1 {
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  font-size: 24px;
+}
+
+#connectBtn {
+  background: linear-gradient(90deg, #ff9500, #ffb84d);
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#connectBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ff9500;
+}
+
+/* Mode Buttons */
+#modeSelector {
+  margin: 20px auto;
+  text-align: center;
+}
+
+.mode-btn {
+  background: #21262d;
+  padding: 10px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mode-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ff9500;
+}
+
+.mode-btn.active {
+  background: #39d353;
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #55c167;
+}
+
+/* Servo Grid */
+#servoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.servo-card {
+  background: #161b22;
+  padding: 15px;
+  border-radius: 50px;
+  box-shadow: 0 0 15px rgba(0, 255, 100, 0.3);
+  transition: 0.3s;
+}
+
+.servo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0, 255, 100, 0.6);
+}
+
+.servo-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.servo-angle {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+input[type="range"] {
+  width: 50%;
+  accent-color: #007aff;
+}
+
+/* Recording / Playback Controls */
+.recording-label {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#recordControls {
+  margin-top: 12px;
+  padding: 15px;
+  background: #161b22;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-radius: 10px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#recordControls button:hover {
+  background: #30363d;
+  transform: scale(1.05);
+}
+
+#startRec {
+  background-color: rgba(0, 255, 100, 0.6);
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#stopRec {
+  background-color: rgba(244, 27, 27, 0.6);
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#playRec {
+  background-color: rgba(22, 98, 230, 0.6);
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#stopPlay {
+  background-color: rgba(244, 27, 27, 0.6);
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.playback-speed {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 10px;
+}
+
+.frames-counter {
+  opacity: 0.8;
+}
